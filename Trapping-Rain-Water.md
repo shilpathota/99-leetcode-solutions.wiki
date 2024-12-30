@@ -63,3 +63,40 @@ class Solution {
         return ans;
     }
 }
+```
+
+#### complexity 
+Time complexity - O(N^2)
+
+Space complexity - O(1)
+
+We can do the above solution in one iteration. We use two pointer technique
+
+```java
+class Solution {
+    public int trap(int[] height) {
+        int i=0; int j=height.length-1;
+        int maxarea = 0;
+        int leftMax = height[i];
+        int rightMax = height[j];
+        while(i<j){
+            if(leftMax<rightMax){
+                i++;
+                leftMax = Math.max(leftMax,height[i]);
+                maxarea += leftMax-height[i];
+            }
+            else{
+                j--;
+                rightMax = Math.max(rightMax,height[j]);
+                maxarea += rightMax-height[j];
+            }
+        }
+        return maxarea;
+    }
+}
+
+```
+
+time Complexity - O(N)
+
+Space Complexity - O(1)
