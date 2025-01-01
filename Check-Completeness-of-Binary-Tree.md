@@ -104,4 +104,4 @@ h+1
 h
  =(n+1)/2. Because the last level h has 2 
 h
-  nodes, the BFS queue will have (n+1)/2=
+  nodes, the BFS queue will have (n+1)/2=O(n) elements in the worst-case scenario.
