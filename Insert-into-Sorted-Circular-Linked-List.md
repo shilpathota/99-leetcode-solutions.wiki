@@ -65,6 +65,8 @@ Case 2). The value of new node goes beyond the minimal and maximal values of the
 
 <img src = "https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/Figures/708/708_case_2_1.png" />
 
+<img src="https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/Figures/708/708_case_2_2.png" />
+
 Firstly, we should locate the position of the tail node, by finding a descending order between the adjacent, i.e. the condition of {prev.val > curr.val}, since the nodes are sorted in ascending order, the tail node would have the greatest value of all nodes.
 
 Furthermore, we check if the new value goes beyond the values of tail and head nodes, which are pointed by the prev and curr pointers respectively.
