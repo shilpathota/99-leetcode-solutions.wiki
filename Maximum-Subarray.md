@@ -63,3 +63,12 @@ class Solution {
         return maxsum;
     }
 }
+
+```
+Time complexity: O(N), where N is the length of nums.
+
+We iterate through every element of nums exactly once.
+
+Space complexity: O(1)
+
+No matter how long the input is, we are only ever using 2 variables: currentSubarray and maxSubarray.
