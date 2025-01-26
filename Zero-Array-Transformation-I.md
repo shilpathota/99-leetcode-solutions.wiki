@@ -76,3 +76,30 @@ class Solution {
                 return true;
     }
 }
+```
+- The best way to solve this problem is marking the arr with +1 for the queries starting window and -1 for the ending window.
+- This way we have to mark only the window sizes in the arr
+- As we iterate through numbers calculate the prefix sum of the arr and compare with nums array.
+
+```java
+class Solution {
+    public boolean isZeroArray(int[] nums, int[][] queries) {
+        int[] arr = new int[nums.length];
+        for(int i=0;i<queries.length;i++){
+            arr[queries[i][0]]++;
+            if(queries[i][1]+1<nums.length){
+                arr[queries[i][1]+1]--;
+            }
+        }
+        int cumSum=0;
+                for(int i=0;i<nums.length;i++){
+                    cumSum+=arr[i];
+                    if(nums[i]>cumSum){
+                        return false;
+                    }
+                }
+                return true;
+    }
+}
+```
+Time Complexity and Space Complexity is O(N)
