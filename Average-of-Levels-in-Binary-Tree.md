@@ -21,16 +21,19 @@ Hence return [3, 14.5, 11].
 #### Example 2:
 
 <img src = "https://assets.leetcode.com/uploads/2021/03/09/avg2-tree.jpg" />
+
 ```
 Input: root = [3,9,20,15,7]
 Output: [3.00000,14.50000,11.00000]
  ```
 
 #### Constraints:
+
 ```
 The number of nodes in the tree is in the range [1, 104].
 -231 <= Node.val <= 231 - 1
 ```
+
 ## Solution
 We can use BFS or DFS here to get the numbers of each level and then perform average
 
